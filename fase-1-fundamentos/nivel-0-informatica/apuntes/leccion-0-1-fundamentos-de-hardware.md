@@ -7,7 +7,7 @@ lesson: 1
 difficulty: "beginner"
 estimatedTime: "60 minutos"
 type: "lesson"
-status: "available"
+status: "completed"
 objectives:
   - "Diferenciar el rol de la CPU, la memoria RAM y el almacenamiento SSD/HDD."
   - "Distinguir entre memoria volátil y no volátil y su impacto práctico."
