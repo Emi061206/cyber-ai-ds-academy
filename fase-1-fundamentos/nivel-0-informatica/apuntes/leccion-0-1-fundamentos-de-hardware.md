@@ -1,3 +1,21 @@
+---
+title: "Lección 0.1: Fundamentos de Hardware"
+description: "Resumen de componentes principales (CPU, RAM, SSD/HDD), memoria volátil vs. no volátil, casos prácticos y enfoque de ciberseguridad."
+phase: 1
+level: 0
+lesson: 1
+difficulty: "beginner"
+estimatedTime: "60 minutos"
+type: "lesson"
+status: "available"
+objectives:
+  - "Diferenciar el rol de la CPU, la memoria RAM y el almacenamiento SSD/HDD."
+  - "Distinguir entre memoria volátil y no volátil y su impacto práctico."
+  - "Comprender la relevancia forense (DFIR) y de disponibilidad (DoS) del hardware."
+prerequisites: []
+resources: []
+---
+
 # Lección 0.1: Fundamentos de Hardware
 
 ## 1. Resumen de componentes principales

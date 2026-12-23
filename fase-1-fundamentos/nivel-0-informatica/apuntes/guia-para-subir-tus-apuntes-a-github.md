@@ -1,3 +1,16 @@
+---
+title: "Guía Rápida: Cómo Subir tus Apuntes a GitHub"
+description: "Flujo estándar con Git para organizar lecciones localmente y sincronizarlas con el repositorio cyber-ai-ds-academy."
+phase: 1
+level: 0
+difficulty: "beginner"
+estimatedTime: "15 minutos"
+type: "guide"
+status: "available"
+prerequisites: []
+resources: []
+---
+
 # Guía Rápida: Cómo Subir tus Apuntes a GitHub (`cyber-ai-ds-academy`)
 
 Esta guía explica el flujo estándar con **Git** para organizar tus lecciones en tu computadora y subirlas a tu repositorio en GitHub.
