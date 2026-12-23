@@ -1,5 +1,6 @@
-# Aplicación web local (Forja Digital)
+# Aplicación web local (Forja Digital) y respaldos personales
 web/
+forja-digital-respaldo-*.json
 
 # Dependencies
 node_modules/
